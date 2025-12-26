@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    background-size: 300% 300%;
+    animation: bgMove 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: white;
+}
+
+/* Fondo animado */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Nieve ligera */
+.snow span {
+    position: absolute;
+    top: -10px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 10px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+/* Tarjeta principal */
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 380px;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    animation: fadeIn 1.8s ease;
+    z-index: 2;
+}
+
+/* Entrada suave */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+#text {
+    font-size: 17px;
+    min-height: 60px;
+    opacity: 0.9;
+    transition: opacity 1s ease;
+}
+
+/* Botón */
+button {
+    margin-top: 25px;
+    padding: 12px 26px;
+    border-radius: 25px;
+    border: none;
+    background: rgba(255, 255, 255, 0.9);
+    color: #203a43;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #ffffff;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    font-size: 12px;
+    opacity: 0.7;
+}
